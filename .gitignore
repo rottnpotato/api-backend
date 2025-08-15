@@ -1,0 +1,105 @@
+# compiled output
+/dist
+/node_modules
+/build
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+gemini.md
+updates.md
+readme copy.md
+
+commit-message.txt
+
+api-samples.json
+test-auth.js
+apikey-create.json
+apikey-revoke.json
+apikey-update.json
+apikey-validate.json
+authenticated-request.json
+subscription-create.json
+subscription-update.json
+API-ENDPOINTS.md
+DEPLOYMENT.md
+Dockerfile
+docker-compose.yml
+google.md
+nd.md
+README-API-SAMPLES.md
+README-SAFETY-FILTERING.md
+STRIPE-API-DOCS.json
+STRIPE-TESTING.md
+
+API-Handler-License-Postman-Collection.json
+API-POSTMAN-GUIDE.md
+api-proxy-postman-collection.json
+api-proxy-postman-environment.json
+postman-collection.json
+postman-environment-admin.json
+postman-environment-user.json
+postman-collection-api-keys.json
+postman-collection-subscriptions.json
+postman-collection-transactions.json
+postman-collection-user-subscriptions.json
+postman-collection-admin.json
+postman-environment-admin.json
+postman-environment-user.json
+postman-collection-readme.md
+postman-collection-auth.json
+README-API-SAMPLES.md
+
+# OS
+.DS_Store
+
+# Tests
+/coverage
+/.nyc_output
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+.env.backend
+.env.me
+api-endpoints.json
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+.env.production
+
+
+# temp directory
+.temp
+.tmp
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json

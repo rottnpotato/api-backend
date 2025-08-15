@@ -1,0 +1,3 @@
+description:
+- removed migration template file, since it causes error on the migration process.
+- updated create system prompt migration to prevent inserting data before table creation, preventing error on migration
